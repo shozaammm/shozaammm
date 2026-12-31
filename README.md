@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="header-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="header-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
   <img src="header-light.svg" width="100%" alt="Soham Mondal. Chassis Code finds the right passage in the top 5 for 39 of 40 test questions, vs 34 with keywords alone.">
 </picture>
